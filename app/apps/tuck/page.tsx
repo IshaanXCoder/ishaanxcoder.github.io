@@ -50,6 +50,31 @@ export default function TuckPage() {
           </dl>
         </section>
 
+        <section className="section" id="pick" aria-labelledby="pick-heading">
+          <h2 className="section__title" id="pick-heading">Choosing what to hide</h2>
+          <div className={styles.pickLayout}>
+            <ol className={styles.steps}>
+              <li><strong>Right-click</strong> Tuck’s arrow in the menu bar (or Control-click it).</li>
+              <li>Under <strong>Hide These Icons</strong>, tick every app you want out of sight. The menu stays open, so you can tick several in one go.</li>
+              <li><strong>Click the arrow</strong> or press <strong>⌘⇧2</strong>. Ticked icons tuck away; click again to bring them all back.</li>
+              <li>Changed your mind? Untick an app and its icon returns straight away.</li>
+            </ol>
+            <figure className={styles.menuMock} aria-label="Illustration of Tuck’s right-click menu">
+              <p className={styles.menuHeader}>Hide These Icons:</p>
+              <p><span className={styles.box} data-on="true">✓</span>Nook</p>
+              <p><span className={styles.box} data-on="true">✓</span>CodexBar</p>
+              <p><span className={styles.box} />Raycast</p>
+              <hr />
+              <p>Running Apps <span aria-hidden>›</span></p>
+              <p>Hide Again After <span aria-hidden>›</span></p>
+              <p>Launch at Login</p>
+              <hr />
+              <p>Quit Tuck</p>
+            </figure>
+          </div>
+          <p className={styles.body}>The list shows every app that currently has a menu bar icon. Apple’s own icons (clock, Wi-Fi, battery, Control Center) aren’t listed because macOS keeps them visible. Your choices are remembered, even after a restart.</p>
+        </section>
+
         <section className="section" id="install" aria-labelledby="install-heading">
           <h2 className="section__title" id="install-heading">Getting started</h2>
           <ol className={styles.steps}>
