@@ -26,7 +26,7 @@ export default function AppsPage() {
           </p>
           <p>
             This is where those experiments live: things I wanted on my own computer,
-            made useful enough to share. Two so far. More when curiosity wins again.
+            made useful enough to share. Three so far. More when curiosity wins again.
           </p>
         </header>
 
@@ -52,6 +52,17 @@ export default function AppsPage() {
               </div>
               <p>Hide the menu bar icons you don’t need. Tick them once, click the arrow, done. Plus a quick look at every open app and the memory it’s using.</p>
               <span className={styles.cardLink}>Meet Tuck <span aria-hidden>↗</span></span>
+            </div>
+          </Link>
+          <Link className={styles.appCard} href="/apps/nook/">
+            <div className={styles.cardPreview}><Image className={styles.appIcon} src="/images/nook-icon.png" width={512} height={512} alt="" /></div>
+            <div className={styles.cardBody}>
+              <div className={styles.cardHeading}>
+                <h3>Nook</h3>
+                <span className={styles.availability}>Free for Mac</span>
+              </div>
+              <p>Focus and planning in the menu bar: what’s now, what’s next, what you’ve done. Tasks, focus sessions, today’s calendar, a streak grid, and blocks that keep distractions shut.</p>
+              <span className={styles.cardLink}>Meet Nook <span aria-hidden>↗</span></span>
             </div>
           </Link>
         </section>
